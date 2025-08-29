@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		41B4CA322E6162EA00A06DBB /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 41B4CA312E6162EA00A06DBB /* GoogleSignIn */; };
+		41B4CA342E6162EA00A06DBB /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 41B4CA332E6162EA00A06DBB /* GoogleSignInSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		41B4CA132E6162A700A06DBB /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +70,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				41B4CA322E6162EA00A06DBB /* GoogleSignIn in Frameworks */,
+				41B4CA342E6162EA00A06DBB /* GoogleSignInSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +132,8 @@
 			);
 			name = SmartCalendarAgent;
 			packageProductDependencies = (
+				41B4CA312E6162EA00A06DBB /* GoogleSignIn */,
+				41B4CA332E6162EA00A06DBB /* GoogleSignInSwift */,
 			);
 			productName = SmartCalendarAgent;
 			productReference = 41B4CA012E6162A600A06DBB /* SmartCalendarAgent.app */;
@@ -208,6 +217,9 @@
 			);
 			mainGroup = 41B4C9F82E6162A600A06DBB;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				41B4CA302E6162EA00A06DBB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 41B4CA022E6162A600A06DBB /* Products */;
 			projectDirPath = "";
@@ -575,6 +587,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		41B4CA302E6162EA00A06DBB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		41B4CA312E6162EA00A06DBB /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 41B4CA302E6162EA00A06DBB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		41B4CA332E6162EA00A06DBB /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 41B4CA302E6162EA00A06DBB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 41B4C9F92E6162A600A06DBB /* Project object */;
 }
